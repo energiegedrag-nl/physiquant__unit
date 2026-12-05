@@ -79,7 +79,7 @@ This data is made available under the [CC BY 4.0](./LICENSE.md) by the [Research
 ## Credits
 
 Author: 
-* Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Twitter [@HeNRGi](https://twitter.com/HeNRGi)
+* Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Bluesky [@henrgi.terhofte.net](https://bsky.app/profile/henrgi.terhofte.net)
 
 ## References
 
